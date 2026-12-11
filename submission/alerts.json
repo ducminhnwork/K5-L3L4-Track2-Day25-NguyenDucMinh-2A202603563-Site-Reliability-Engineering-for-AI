@@ -1,6 +1,8 @@
 {
-  "_doc": "Luật cảnh báo burn-rate (Phần E). Một luật bắn khi burn rate vượt ngưỡng ở CẢ cửa sổ dài lẫn cửa sổ ngắn. severity: page | ticket.",
+  "_doc": "Luat canh bao burn-rate (Phan E). Mot luat ban khi burn rate vuot nguong o CA cua so dai lan cua so ngan. severity: page | ticket.",
   "rules": [
-    {"name": "error-rate-5m", "severity": "page", "long_window_min": 5, "short_window_min": 5, "burn_rate": 1.0}
+    {"name": "fast-burn-1h", "severity": "page", "long_window_min": 60, "short_window_min": 5, "burn_rate": 14.4},
+    {"name": "slow-burn-6h", "severity": "page", "long_window_min": 360, "short_window_min": 30, "burn_rate": 6.0},
+    {"name": "chronic-3d", "severity": "ticket", "long_window_min": 4320, "short_window_min": 360, "burn_rate": 1.0}
   ]
 }
